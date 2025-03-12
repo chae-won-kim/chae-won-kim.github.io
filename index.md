@@ -53,7 +53,7 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 - **Let's Go Real Talk: Spoken Dialogue Model for Face-to-Face Conversation**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Se Jin Park\*, <u>Chae Won Kim</u>\*, Hyeongseop Rha, Minsu Kim, Joanna Hong, Jeonghun Yeo, Yong Man Ro 
+&nbsp;&nbsp;&nbsp;&nbsp;Se Jin Park\*, <u>Chae Won Kim</u>\*, Hyeongseop Rha, Minsu Kim, Joanna Hong, Jeonghun Yeo, Yong Man Ro (* equal contribution)
 &nbsp;&nbsp;&nbsp;&nbsp;Proceedings of the Annual Meeting of the Association for Computational Linguistics (<span style="color:rgb(72, 133, 224)">**ACL**</span>) <span style="color:rgb(224, 72, 72)">**Oral**</span>, 2024  
 &nbsp;&nbsp;&nbsp;&nbsp;🏆Received **Outstanding Paper Award**  
 &nbsp;&nbsp;&nbsp;&nbsp;**\[[paper](https://arxiv.org/pdf/2406.07867)\] | \[[data](https://huggingface.co/datasets/IVLLab/MultiDialog)\] | \[[demo](https://multidialog.github.io/)\]**  
@@ -86,13 +86,14 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 ## Teaching Experience 
 
-- EE474 Introduction to Multimedia, KAIST (2024 Spring)  
-- EE305 Introduction to Electronics Design Lab, KAIST (2023 Fall)
+- EE474 Introduction to Multimedia, KAIST (2024 Spring, 2025 Spring)  
+- EE305 Introduction to Electronics Design Lab, KAIST (2023 Fall, 2024 Fall)
 
 ## Review Experience 
 
 - IEEE Transactions on Circuits and Systems for Video Technology
-- CVPR 2024
+- CVPR 2025
+- ACL 2025
 
 # Work Experience
 
