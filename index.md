@@ -113,7 +113,7 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 - WACV 2026
 - ICIP 2026
 - NeurIPS 2026
-- AAAI 2027
+- AAAI 2026, 2027
 
 # Work Experience
 
