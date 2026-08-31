@@ -17,7 +17,19 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 # Publications
 
+### 2026
+
+- **Diffusion Large Language Models for Visual Speech Recognition**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, <u>Chae Won Kim</u>, Hyeongseop Rha, Yong Man Ro
+&nbsp;&nbsp;&nbsp;&nbsp;Proceedings of the Conference on Empirical Methods in Natural Language Processing (<span style="color:rgb(72, 133, 224)">**EMNLP**</span>), 2026    **\[[paper](https://arxiv.org/abs/2605.28456)\] | \[[code](https://github.com/JeongHun0716/dllm-vsr)\]**
+
 ### 2025
+
+- **Zero-avsr: Zero-shot audio-visual speech recognition with llms by learning language-agnostic speech representations**
+
+&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, Minsu Kim, <u>Chae Won Kim</u>, Stavros Petridis, Yong Man Ro
+&nbsp;&nbsp;&nbsp;&nbsp;International Conference on Computer Vision (<span style="color:rgb(72, 133, 224)">**ICCV**</span>), 2025    **\[[paper](https://ieeexplore.ieee.org/abstract/document/11445359)\] | \[[code](https://bit.ly/zero-avsr)\]**
 
 - **Personalized Lip Reading: Adapting to Your Unique Lip Movements with Vision and Language**
 
@@ -29,7 +41,7 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 - **Phantom of Latent for Large Language and Vision Models**
 
 &nbsp;&nbsp;&nbsp;&nbsp;Byung-Kwan Lee, Sangyun Chung, <u>Chae Won Kim</u>, Beomchan Park, Yong Man Ro  
-&nbsp;&nbsp;&nbsp;&nbsp;Preparation for ICLR 2025    **\[[paper](https://arxiv.org/abs/2409.14713)\] | \[[code](https://github.com/ByungKwanLee/Phantom)\]**
+&nbsp;&nbsp;&nbsp;&nbsp;ArXiv 2024    **\[[paper](https://arxiv.org/abs/2409.14713)\] | \[[code](https://github.com/ByungKwanLee/Phantom)\]**
 
 - **TroL: Traversal of Layers for Large Language and Vision Models**
 
@@ -88,12 +100,20 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 - EE474 Introduction to Multimedia, KAIST (2024 Spring, 2025 Spring)  
 - EE305 Introduction to Electronics Design Lab, KAIST (2023 Fall, 2024 Fall)
+- EE89907 
 
 ## Review Experience 
 
 - IEEE Transactions on Circuits and Systems for Video Technology
-- CVPR 2025
-- ACL 2025
+- IEEE Transactions on Image Processing
+- ACL 2025, 2026
+- EMNLP 2026
+- CVPR 2025, 2026
+- ECCV 2026
+- WACV 2026
+- ICIP 2026
+- NeurIPS 2026
+- AAAI 2027
 
 # Work Experience
 
