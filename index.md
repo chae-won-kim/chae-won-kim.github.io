@@ -21,19 +21,19 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 - **Diffusion Large Language Models for Visual Speech Recognition**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, <u>Chae Won Kim</u>, Hyeongseop Rha, Yong Man Ro
+&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, <u>Chae Won Kim</u>, Hyeongseop Rha, Yong Man Ro  
 &nbsp;&nbsp;&nbsp;&nbsp;Proceedings of the Conference on Empirical Methods in Natural Language Processing (<span style="color:rgb(72, 133, 224)">**EMNLP**</span>), 2026    **\[[paper](https://arxiv.org/abs/2605.28456)\] | \[[code](https://github.com/JeongHun0716/dllm-vsr)\]**
 
 ### 2025
 
 - **Zero-avsr: Zero-shot audio-visual speech recognition with llms by learning language-agnostic speech representations**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, Minsu Kim, <u>Chae Won Kim</u>, Stavros Petridis, Yong Man Ro
+&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, Minsu Kim, <u>Chae Won Kim</u>, Stavros Petridis, Yong Man Ro  
 &nbsp;&nbsp;&nbsp;&nbsp;International Conference on Computer Vision (<span style="color:rgb(72, 133, 224)">**ICCV**</span>), 2025    **\[[paper](https://ieeexplore.ieee.org/abstract/document/11445359)\] | \[[code](https://bit.ly/zero-avsr)\]**
 
 - **Personalized Lip Reading: Adapting to Your Unique Lip Movements with Vision and Language**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, <u>Chae Won Kim</u>, Hyunjun Kim, Hyeongseop Rha, Seunghee Han, Wen-Huang Cheng, Yong Man Ro
+&nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, <u>Chae Won Kim</u>, Hyunjun Kim, Hyeongseop Rha, Seunghee Han, Wen-Huang Cheng, Yong Man Ro  
 &nbsp;&nbsp;&nbsp;&nbsp;AAAI Conference on Artificial Intelligence (<span style="color:rgb(72, 133, 224)">**AAAI**</span>), 2025    **\[[paper](https://arxiv.org/abs/2409.00986)\] | \[[code](https://github.com/JeongHun0716/Personalized-Lip-Reading)\]**
 
 ### 2024
@@ -65,7 +65,7 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 - **Let's Go Real Talk: Spoken Dialogue Model for Face-to-Face Conversation**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Se Jin Park\*, <u>Chae Won Kim</u>\*, Hyeongseop Rha, Minsu Kim, Joanna Hong, Jeonghun Yeo, Yong Man Ro (* equal contribution)
+&nbsp;&nbsp;&nbsp;&nbsp;Se Jin Park\*, <u>Chae Won Kim</u>\*, Hyeongseop Rha, Minsu Kim, Joanna Hong, Jeonghun Yeo, Yong Man Ro (* equal contribution)  
 &nbsp;&nbsp;&nbsp;&nbsp;Proceedings of the Annual Meeting of the Association for Computational Linguistics (<span style="color:rgb(72, 133, 224)">**ACL**</span>) <span style="color:rgb(224, 72, 72)">**Oral**</span>, 2024  
 &nbsp;&nbsp;&nbsp;&nbsp;🏆Received **Outstanding Paper Award**  
 &nbsp;&nbsp;&nbsp;&nbsp;**\[[paper](https://arxiv.org/pdf/2406.07867)\] | \[[data](https://huggingface.co/datasets/IVLLab/MultiDialog)\] | \[[demo](https://multidialog.github.io/)\]**  
