@@ -22,7 +22,9 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 - **Diffusion Large Language Models for Visual Speech Recognition**
 
 &nbsp;&nbsp;&nbsp;&nbsp;Jeong Hun Yeo, <u>Chae Won Kim</u>, Hyeongseop Rha, Yong Man Ro  
-&nbsp;&nbsp;&nbsp;&nbsp;Proceedings of the Conference on Empirical Methods in Natural Language Processing (<span style="color:rgb(72, 133, 224)">**EMNLP**</span>), 2026    **\[[paper](https://arxiv.org/abs/2605.28456)\] | \[[code](https://github.com/JeongHun0716/dllm-vsr)\]**
+&nbsp;&nbsp;&nbsp;&nbsp;Proceedings of the Conference on Empirical Methods in Natural Language Processing (<span style="color:rgb(72, 133, 224)">**EMNLP**</span>), 2026  
+&nbsp;&nbsp;&nbsp;&nbsp;🏆Received **Outstanding Paper Award**  
+&nbsp;&nbsp;&nbsp;&nbsp;**\[[paper](https://arxiv.org/abs/2605.28456)\] | \[[code](https://github.com/JeongHun0716/dllm-vsr)\]**
 
 ### 2025
 
@@ -81,6 +83,23 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 
 &nbsp;&nbsp;&nbsp;&nbsp;Minsu Kim, <u>Chae Won Kim</u>, Yong Man Ro  
 &nbsp;&nbsp;&nbsp;&nbsp;AAAI Conference on Artificial Intelligence (<span style="color:rgb(72, 133, 224)">**AAAI**</span>), 2023    **\[[paper](https://arxiv.org/abs/2303.08670)\]**
+
+# Awards
+
+- **2026** — **Outstanding Paper Award**, EMNLP 2026  
+  Paper: [Diffusion Large Language Models for Visual Speech Recognition](https://arxiv.org/abs/2605.28456)
+
+- **2025** — **Bronze Prize**, 31st Samsung HumanTech Paper Awards (Computer Science & Engineering)  
+  Paper: [Meteor: Mamba-based Traversal of Rationale for Large Language and Vision Models](https://arxiv.org/abs/2405.15574)
+
+- **2024** — **Outstanding Paper Award**, ACL 2024  
+  Paper: [Let's Go Real Talk: Spoken Dialogue Model for Face-to-Face Conversation](https://arxiv.org/pdf/2406.07867)
+
+- **2024** — **Best Paper Award**, KCC Explainable AI (XAI) Workshop  
+  Paper: [CoLLaVO: Crayon Large Language and Vision mOdel](https://aclanthology.org/2024.findings-acl.66/)  
+  [KAIST News](https://news.kaist.ac.kr/news/html/news/?mode=V&mng_no=38170) · [INEEJI News](https://www.ineeji.com/en/html/press/press_view.php?idx=249)
+
+- **2023 – Present** — **Government Scholarship**, KAIST
 
 # Education
 
