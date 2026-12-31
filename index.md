@@ -96,24 +96,36 @@ I am a Ph.D. student at the Electrical Engineering Department, Korea Advanced In
 - George Walton Comprehensive High School, U.S.  (2012 - 2016)
 
 
-## Teaching Experience 
+## Teaching Experience
 
-- EE474 Introduction to Multimedia, KAIST (2024 Spring, 2025 Spring)  
-- EE305 Introduction to Electronics Design Lab, KAIST (2023 Fall, 2024 Fall)
-- EE89907 
+*Teaching Assistant, Korea Advanced Institute of Science and Technology (KAIST)*
 
-## Review Experience 
+- **EE.89907** Special Topics in Signal Processing: Multimedia Processing and Learning *(2026 Fall)*
+- **EE.40074** Introduction to Multimedia *(2024 Spring, 2025 Spring)*
+- **EE.30005** Introduction to Electronics Design Lab *(2023 Fall, 2024 Fall, 2026 Spring)*
+- **EE.20002** Signals and Systems *(2025 Fall)*
 
-- IEEE Transactions on Circuits and Systems for Video Technology
-- IEEE Transactions on Image Processing
-- ACL 2025, 2026
-- EMNLP 2026
-- CVPR 2025, 2026
-- ECCV 2026
-- WACV 2026
-- ICIP 2026
-- NeurIPS 2026
-- AAAI 2026, 2027
+## Academic Service (Peer Review)
+
+### Conferences
+
+- **ACL Rolling Review (ARR)**
+  - August 2026 *(EACL 2027)*
+  - May 2026 *(EMNLP 2026)*
+  - January 2026 *(ACL 2026)*
+  - May 2025 *(EMNLP 2025)*
+  - February 2025 *(ACL 2025)*
+- **IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)** — 2025, 2026, 2027
+- **European Conference on Computer Vision (ECCV)** — 2026
+- **IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)** — 2026
+- **IEEE International Conference on Image Processing (ICIP)** — 2026
+- **Conference on Neural Information Processing Systems (NeurIPS)** — 2026
+- **AAAI Conference on Artificial Intelligence (AAAI)** — 2026, 2027
+
+### Journals
+
+- **IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)**
+- **IEEE Transactions on Image Processing (TIP)**
 
 # Work Experience
 
